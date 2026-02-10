@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Amor Eterno - María Emilia ♥</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Música de fondo SOLO para Viernes 13 -->
+    <audio id="backgroundMusicViernes13" loop>
+        <source src="assets/music/viernes13.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Botón de control de música (solo visible en Viernes 13) -->
+    <button id="musicToggle" class="music-control oculta">
+        <span id="musicIcon">🎵</span>
+    </button>
+
+    <!-- Partículas de fondo -->
+    <div class="particulas-fondo" id="particulas"></div>
+
+    <!-- ============================================ -->
+    <!-- SECCIÓN 1: PETICIÓN SAN VALENTÍN - 12 FEB   -->
+    <!-- ============================================ -->
+    <section id="seccion-peticion" class="seccion-completa oculta">
+        <div class="marco-victoriano">
+            <div class="ornamento-esquina esquina-superior-izq"></div>
+            <div class="ornamento-esquina esquina-superior-der"></div>
+            <div class="ornamento-esquina esquina-inferior-izq"></div>
+            <div class="ornamento-esquina esquina-inferior-der"></div>
+
+            <div class="contenedor-central">
+                <h1 class="titulo-principal">
+                    <span class="letra-capital">M</span>i Querida María Emilia
+                </h1>
+
+                <!-- Corazones flotantes animados -->
+                <div class="corazones-container">
+                    <div class="corazon-flotante" style="left: 10%; animation-delay: 0s;"></div>
+                    <div class="corazon-flotante" style="left: 25%; animation-delay: 0.5s;"></div>
+                    <div class="corazon-flotante" style="left: 40%; animation-delay: 1s;"></div>
+                    <div class="corazon-flotante" style="left: 55%; animation-delay: 1.5s;"></div>
+                    <div class="corazon-flotante" style="left: 70%; animation-delay: 2s;"></div>
+                    <div class="corazon-flotante" style="left: 85%; animation-delay: 2.5s;"></div>
+                </div>
+
+                <!-- Rosa 3D central -->
+                <div class="rosa-3d-container">
+                    <div class="rosa-3d">
+                        <div class="petalo p1"></div>
+                        <div class="petalo p2"></div>
+                        <div class="petalo p3"></div>
+                        <div class="petalo p4"></div>
+                        <div class="petalo p5"></div>
+                        <div class="petalo p6"></div>
+                        <div class="centro-rosa"></div>
+                    </div>
+                    <div class="tallo"></div>
+                    <div class="hoja hoja-izq"></div>
+                    <div class="hoja hoja-der"></div>
+                </div>
+
+                <div class="carta-peticion">
+                    <p class="texto-romantico primera-letra">
+                        En este día que precede a la celebración del amor, mi corazón late 
+                        con una pregunta que anhela salir de mis labios. Desde aquel bendito 
+                        14 de noviembre, cuando el destino nos unió, cada día ha sido una página 
+                        más en nuestro libro de amor.
+                    </p>
+
+                    <p class="texto-romantico">
+                        Como los poetas victorianos escribían a sus musas, así yo escribo para ti, 
+                        mi amada. Tus ojos son el faro que guía mi alma en las noches más oscuras, 
+                        tu sonrisa es el sol que ilumina mis amaneceres.
+                    </p>
+
+                    <div class="pregunta-especial">
+                        <h2 class="pregunta-titulo">María Emilia Vidal Roldán</h2>
+                        <p class="pregunta-texto">
+                            ¿Me concederías el más sublime de los honores?<br>
+                            ¿Aceptarías ser mi Valentín este 14 de febrero?
+                        </p>
+                        
+                        <div class="botones-respuesta">
+                            <button class="boton-si" onclick="respuestaSi()">
+                                ¡Sí, mi amor! ♥
+                            </button>
+                            <button class="boton-no" onmouseover="moverBotonNo(this)" onclick="return false;">
+                                No
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="firma-carta">
+                        Con todo mi amor,<br>
+                        <span class="nombre-firma">Mateo Alejandro Contreras Matute</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECCIÓN 2: VIERNES 13 - 13 FEB              -->
+    <!-- ============================================ -->
+    <section id="seccion-viernes13" class="seccion-completa oculta">
+        <div class="marco-victoriano">
+            <div class="ornamento-esquina esquina-superior-izq"></div>
+            <div class="ornamento-esquina esquina-superior-der"></div>
+            <div class="ornamento-esquina esquina-inferior-izq"></div>
+            <div class="ornamento-esquina esquina-inferior-der"></div>
+
+            <div class="contenedor-central">
+                <h1 class="titulo-principal viernes13-titulo">
+                    <span class="letra-capital">V</span>iernes 13 de Amor
+                </h1>
+
+                <!-- Flores amarillas animadas -->
+                <div class="flores-amarillas-container">
+                    <div class="flor-amarilla" style="left: 5%; top: 20%;"></div>
+                    <div class="flor-amarilla" style="left: 15%; top: 60%;"></div>
+                    <div class="flor-amarilla" style="right: 5%; top: 30%;"></div>
+                    <div class="flor-amarilla" style="right: 15%; top: 70%;"></div>
+                    <div class="flor-amarilla" style="left: 50%; top: 10%;"></div>
+                </div>
+
+                <div class="info-viernes13">
+                    <p class="texto-romantico"> 
+                        Aunque muchos le temen al viernes 13, para nosotros es un día más para celebrar 
+                        nuestro amor con flores amarillas, símbolo de alegría, optimismo y amor verdadero.
+                    </p>
+                </div>
+
+                <div class="carta-viernes13">
+                    <h2 class="subtitulo-decorativo">Mi Carta para Ti</h2>
+                    
+                    <div class="texto-carta-viernes13">
+                        <p class="texto-romantico primera-letra">
+                            Mi dulce María Emilia,
+                        </p>
+                        
+                        <p class="texto-romantico">
+                            En este viernes 13, permiteme regalarte no solo flores,
+                            sino también las palabras que brotan de lo más profundo de mi corazón.
+                        </p>
+
+                        <p class="texto-romantico">
+                            Contigo cada día es especial, y en este día permíteme expresar lo que siento por ti.
+                            Desde el corazon mi amada Emi muaaa me encantas.
+                        </p>
+
+                        <p class="texto-romantico">
+                            Mañana cumpliremos otro mes más y será uno de los días que más recordarás
+                            eso lo tengo segurooooo.
+
+                            Ya verás.
+                        </p>
+
+                        <!-- ESPACIO PARA TU CARTA PERSONALIZADA -->
+                        <div class="carta-personal-editable">
+                            <p class="texto-romantico">
+                                <!-- AQUÍ PUEDES ESCRIBIR TU PROPIA CARTA -->
+                                <!-- Edita este texto con tus propias palabras -->
+                                Feliz Viernes 13 mi amor. Que este día sea tan especial como tú lo eres para mí.
+                                Alguna vez alguien me dijo "No puedes querer lo que tienes, y no puedes tener lo que quieres",
+                                pero yo tengo la fortuna de amar lo que tengo, y lo que tengo eres tú. Te amo con todo mi corazón.
+
+                                Att: El Amor de tu Vida 
+                            </p>
+                        </div>
+
+                        <p class="firma-carta">
+                            Siempre tuyo,<br>
+                            <span class="nombre-firma">Mateo</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Galería de fotos Viernes 13 -->
+                <div class="galeria-fotos-v13">
+                    <h3 class="subtitulo-galeria">Nuestros Momentos Especiales</h3>
+                    <div class="contenedor-fotos">
+                        <div class="foto-marco">
+                            <img src="assets/images/foto1.jpeg" alt="Nosotros" class="foto-vintage">
+                            <div class="marco-foto-decorativo"></div>
+                        </div>
+                        <div class="foto-marco">
+                            <img src="assets/images/foto2.jpeg" alt="Nosotros" class="foto-vintage">
+                            <div class="marco-foto-decorativo"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECCIÓN 3: SAN VALENTÍN - 14 FEB            -->
+    <!-- ============================================ -->
+    <section id="seccion-sanvalentin" class="seccion-completa oculta">
+        <div class="marco-victoriano marco-elaborado">
+            <div class="ornamento-esquina esquina-superior-izq"></div>
+            <div class="ornamento-esquina esquina-superior-der"></div>
+            <div class="ornamento-esquina esquina-inferior-izq"></div>
+            <div class="ornamento-esquina esquina-inferior-der"></div>
+
+            <!-- Pétalos cayendo -->
+            <div class="petalos-cayendo" id="petalos-container"></div>
+
+            <div class="contenedor-central san-valentin-especial">
+                <h1 class="titulo-principal titulo-sanvalentin">
+                    <span class="letra-capital-grande">F</span>eliz San Valentín
+                    <div class="subtitulo-amor">Mi Amada María Emilia</div>
+                </h1>
+
+                <!-- Decoración de rosas y tulipanes -->
+                <div class="decoracion-flores-sv">
+                    <div class="rosas-esquina rosa-izq-superior"></div>
+                    <div class="rosas-esquina rosa-der-superior"></div>
+                    <div class="tulipanes-decorativos tulipan-izq"></div>
+                    <div class="tulipanes-decorativos tulipan-der"></div>
+                </div>
+
+                <!-- Carta principal de San Valentín -->
+                <div class="carta-sanvalentin-principal">
+                    <div class="sello-cera"></div>
+                    
+                    <div class="contenido-carta-sv">
+                        <p class="fecha-carta">14 de Febrero de 2026</p>
+                        
+                        <p class="texto-romantico primera-letra">
+                            Mi Adorada María Emilia Vidal Roldán,
+                        </p>
+
+                        <p class="texto-romantico">
+                            En este día consagrado al amor, en el que Cupido lanza sus flechas y los 
+                            corazones laten al unísono, me encuentro sin palabras suficientes para 
+                            expresar la magnitud de mis sentimientos hacia ti.
+                        </p>
+
+                        <p class="texto-romantico">
+                            Han pasado tres meses desde aquel mágico 14 de noviembre de 2025, y cada 
+                            momento a tu lado ha sido como vivir en un cuento de amor eterno. Tú eres 
+                            mi musa, mi inspiración, mi razón de ser.
+                        </p>
+
+                        <p class="texto-romantico">
+                            Como decían los poetas victorianos: "El amor no se mira, se siente", y yo 
+                            siento tu amor en cada latido de mi corazón, en cada respiración, en cada 
+                            pensamiento que cruza mi mente.
+                        </p>
+
+                        <!-- ESPACIO PARA TU CARTA PERSONALIZADA DE SAN VALENTÍN -->
+                        <div class="carta-personal-sanvalentin">
+                            <p class="texto-romantico">
+                                <!-- ESCRIBE AQUÍ TU CARTA PERSONAL MÁS ROMÁNTICA -->
+                                Nací un 08 de noviembre de 2008, pero desde que te conocí
+                                el 14 de noviembre de 2025, siento comencé a vivir realmente.
+                                Eres la persona más maravillosa que he conocido, y cada día a
+                                tu lado es un regalo. Eres y serás siempre aquello que más amo,
+                                y tenerte para mi representa algo tan hermoso que no encuentro
+                                palabras para describirlo. Maria Emilia, te diría que te amo con mi
+                                vida pero estoy seguro que te amo con el alma, porque la vida se termina
+                                pero al alma la eternidad no le afecta, y mi amor por ti es eterno.
+                                Gracias por ser mi compañera, mi amiga, mi confidente, mi todo.
+                                Te amo más de lo que las palabras pueden expresar. Mi piojito.
+
+                                Espero que este San Valentín logremos crear recuerdos tan hermosos como
+                                los que hemos vivido hasta ahora, y que cada día juntos sea una nueva página
+                                en nuestro libro de amor verdadero. 
+
+                                Te amo mucho mi vida bella.
+
+                                Att: El Amor de tu Vida
+                            </p>
+                        </div>
+
+                        <div class="promesa-amor">
+                            <h3 class="titulo-promesa">Mi Promesa Eterna</h3>
+                            <p class="texto-romantico texto-promesa">
+                                Prometo amarte cada día más que el anterior, cuidar de tu corazón como 
+                                el tesoro más preciado, hacer de cada momento juntos un recuerdo inolvidable, 
+                                y construir contigo un amor que trascienda el tiempo.
+                            </p>
+                        </div>
+
+                        <p class="firma-carta firma-elaborada">
+                            Con todo mi amor infinito,<br>
+                            <span class="nombre-firma">Mateo Alejandro Contreras Matute</span>
+                            <div class="corazon-firma">♥</div>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Galería de fotos San Valentín -->
+                <div class="galeria-sanvalentin">
+                    <h3 class="subtitulo-galeria">Nuestros Momentos de Amor</h3>
+                    <div class="grid-fotos-sv">
+                        <div class="foto-marco-sv">
+                            <img src="assets/images/foto3.jpeg" alt="Nosotros" class="foto-vintage">
+                        </div>
+                        <div class="foto-marco-sv">
+                            <img src="assets/images/foto4.jpeg" alt="Nosotros" class="foto-vintage">
+                        </div>
+                        <div class="foto-marco-sv">
+                            <img src="assets/images/foto5.jpeg" alt="Nosotros" class="foto-vintage">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video especial -->
+                <div class="seccion-video">
+                    <h3 class="subtitulo-galeria">Un Video Especial Para Ti</h3>
+                    <div class="contenedor-video-vintage">
+                        <video controls class="video-romantico">
+                            <source src="assets/videos/video1.mp4" type="video/mp4">
+                            Tu navegador no soporta video HTML5.
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Canción dedicada -->
+                <div class="seccion-cancion">
+                    <h3 class="subtitulo-galeria">Nuestra Canción</h3>
+                    <div class="reproductor-vintage">
+                        <audio id="cancionSanValentin" controls class="audio-romantico">
+                            <source src="assets/music/calle13.mp3" type="audio/mpeg">
+                        </audio>
+                        <p class="texto-cancion">Esta canción me recuerda a ti cada vez que la escucho ♥</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECCIÓN 4: ANIVERSARIO 3 MESES - 14 FEB     -->
+    <!-- ============================================ -->
+    <section id="seccion-aniversario" class="seccion-completa oculta">
+        <div class="marco-victoriano marco-aniversario">
+            <div class="ornamento-esquina esquina-superior-izq"></div>
+            <div class="ornamento-esquina esquina-superior-der"></div>
+            <div class="ornamento-esquina esquina-inferior-izq"></div>
+            <div class="ornamento-esquina esquina-inferior-der"></div>
+
+            <!-- Confeti animado -->
+            <div class="confeti-container" id="confeti"></div>
+
+            <div class="contenedor-central aniversario-especial">
+                <h1 class="titulo-principal titulo-aniversario">
+                    <span class="letra-capital-grande">3</span> Meses de Amor Infinito
+                </h1>
+
+                <div class="fecha-aniversario">
+                    <p class="texto-fecha">14 de Noviembre 2025 - 14 de Febrero 2026</p>
+                </div>
+
+                <!-- Línea de tiempo del amor -->
+                <div class="linea-tiempo">
+                    <h3 class="subtitulo-decorativo">Nuestra Historia de Amor</h3>
+                    <div class="timeline">
+                        <div class="evento-timeline">
+                            <div class="punto-timeline"></div>
+                            <div class="contenido-evento">
+                                <h4>14 de Noviembre 2025</h4>
+                                <p>El día que comenzó nuestra historia</p>
+                            </div>
+                        </div>
+                        <div class="evento-timeline">
+                            <div class="punto-timeline"></div>
+                            <div class="contenido-evento">
+                                <h4>1 Mes de Amor</h4>
+                                <p>Cada día más enamorado de ti</p>
+                            </div>
+                        </div>
+                        <div class="evento-timeline">
+                            <div class="punto-timeline"></div>
+                            <div class="contenido-evento">
+                                <h4>2 Meses Juntos</h4>
+                                <p>Construyendo recuerdos inolvidables</p>
+                            </div>
+                        </div>
+                        <div class="evento-timeline activo">
+                            <div class="punto-timeline"></div>
+                            <div class="contenido-evento">
+                                <h4>¡3 Meses! 💕</h4>
+                                <p>Y muchos más por venir...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carta de aniversario -->
+                <div class="carta-aniversario">
+                    <h2 class="subtitulo-decorativo">Tres Meses de Felicidad</h2>
+                    
+                    <div class="texto-carta-aniversario">
+                        <p class="texto-romantico primera-letra">
+                            Mi Amor Eterno, María Emilia,
+                        </p>
+
+                        <p class="texto-romantico">
+                            Hoy celebramos tres meses desde que nuestras vidas se entrelazaron en un 
+                            abrazo eterno. Tres meses que han sido los más felices de mi existencia, 
+                            tres meses llenos de risas, sueños compartidos y amor infinito.
+                        </p>
+
+                        <p class="texto-romantico">
+                            Noventa días pueden parecer poco tiempo, pero contigo cada segundo se convierte 
+                            en una eternidad de felicidad. He aprendido que el amor verdadero no se mide 
+                            en tiempo, sino en momentos, y contigo he vivido miles de momentos perfectos.
+                        </p>
+
+                        <!-- ESPACIO PARA TU CARTA DE ANIVERSARIO -->
+                        <div class="carta-personal-aniversario">
+                            <p class="texto-romantico">
+                                <!-- ESCRIBE AQUÍ TU CARTA PERSONAL DE ANIVERSARIO -->
+                                Ya han pasado 3 meses desde que decidimos que nuestras vidas serían una sola,
+                                estos 3 meses para mi han sido realmente valiosos y llenos de emociones, eneñanzas,
+                                momentos inolvidables, y sobre todo mucho amor. "Estoy segurísimo que nadie en este mundo
+                                ama como yo te amo, y el hecho de que seas mi novia me hace sentir el hombre más afortunado
+                                del universo". 
+
+                                Te voy a contar un sueño que tuve hace unas semanas, en mi sueño tu y yo ya éramos viejitos,
+                                y estábamos sentados en un banco de un parque, y yo te decía "¿Recuerdas cuando nos conocimos?
+                                Todo lo que habíamos vivido paso como un carrusel de fotos, desde el acabar la universidad,
+                                casarnos, viajar por el mundo, tener hijos y en ese momento te miraba a los ojos y te decía
+                                que todo esto se lo debo a Dios, porque cuando te vi por primera vez, fue una casualidad tan grande,
+                                que no podía ser obra del destino, sino de un milagro.
+                                Lastimosamente me desperté antes de que me respondieras.
+
+                                Es un poco complicado explicar lo que sentí con este sueño, pero creo que lo que más me impactó fue
+                                la sensación de felicidad absoluta, esa sensación de volver a dormirse rápido para volver a ese sueño,
+                                pero también la sensación de miedo, miedo a perderte, miedo a que ese sueño no se haga realidad, miedo 
+                                a que el tiempo pase y no podamos vivir todo lo que soñamos juntos.
+
+                                Sin embargo, a pesar de ese miedo, estoy feliz, feliz de saber que cumplimos 3 meses, feliz darme cuenta
+                                que el amor verdadero no solo aparece en cuentos de hada, feliz de poder ayudarte a cumplir tus sueños,
+                                y feliz de que tu mis sueños ya los estás cumpliendo.
+
+                                Bueno mi amor, si esta carta la estuviese escribiendo fisicamente, ya se me habría roto por las lágrimas
+                                que estuviesen cayendo en el papel jajajs, pero bueno, espero que esta carta logre transimitir todo lo 
+                                intento decirte, aunque sinceramente creo que tu ya sabes lo loco que estoy por ti, y lo mucho que te amo.
+
+                                En fin amor, mi carta tal vez sea algo larga y probablemente no me entiendas del todo, solo quiero que sepas
+                                que estoy muy feliz de cumplir 3 meses contigo, y que te prometo que viviremos tu y yo hasta el infinito y
+                                más allá.
+
+                                Att: El Amor de tu Vida                                
+                            </p>
+                        </div>
+
+                        <div class="recuento-amor">
+                            <h4 class="subtitulo-mini">En estos 3 meses hemos:</h4>
+                            <ul class="lista-amor">
+                                <li>✦ Creado 90 días de recuerdos inolvidables</li>
+                                <li>✦ Compartido 2,160 horas de felicidad</li>
+                                <li>✦ Construido un amor que durará toda la vida</li>
+                                <li>✦ Soñado juntos con nuestro futuro</li>
+                            </ul>
+                        </div>
+
+                        <p class="firma-carta">
+                            Por siempre tuyo,<br>
+                            <span class="nombre-firma">Mateo</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Galería de momentos del aniversario -->
+                <div class="galeria-aniversario">
+                    <h3 class="subtitulo-galeria">Nuestros 3 Meses en Imágenes</h3>
+                    <div class="grid-fotos-aniversario">
+                        <div class="foto-marco-aniv">
+                            <img src="assets/images/foto6.jpeg" alt="Mes 1" class="foto-vintage">
+                            <p class="pie-foto">Primer mes ♥</p>
+                        </div>
+                        <div class="foto-marco-aniv">
+                            <img src="assets/images/foto7.jpeg" alt="Mes 2" class="foto-vintage">
+                            <p class="pie-foto">Segundo mes ♥</p>
+                        </div>
+                        <div class="foto-marco-aniv">
+                            <img src="assets/images/foto8.jpeg" alt="Mes 3" class="foto-vintage">
+                            <p class="pie-foto">Tercer mes ♥</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Canción de aniversario con link externo -->
+                <div class="seccion-cancion-aniversario">
+                    <h3 class="subtitulo-galeria">Canción Especial de Aniversario</h3>
+                    
+                    <!-- Opción 1: Audio local -->
+                    <div class="reproductor-vintage">
+                        <audio id="cancionAniversario" controls class="audio-romantico">
+                            <source src="assets/music/llegastetu.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+
+                    <!-- Opción 2: Link a YouTube/Spotify -->
+                    <div class="links-musica">
+                        <p class="texto-link-musica">O escúchala en tu plataforma favorita:</p>
+                        <div class="botones-musica">
+                            <!-- CAMBIA ESTOS LINKS POR TUS LINKS REALES -->
+                            <a href="https://www.youtube.com/watch?v=weKJWqw8-3g" target="_blank" class="boton-youtube">
+                                ▶ YouTube
+                            </a>
+                            <a href="https://open.spotify.com/intl-es/track/609SDGj0txmlAXRrpwee9Y?si=b54701c738554e9a" target="_blank" class="boton-spotify">
+                                ♫ Spotify
+                            </a>
+                        </div>
+                    </div>
+
+                    <p class="texto-cancion-dedicada">
+                        Esta canción es nuestra, mi amor. Cada vez que la escucho, pienso en ti ♥
+                    </p>
+                </div>
+
+                <!-- Mensaje final de aniversario -->
+                <div class="mensaje-final-aniversario">
+                    <p class="texto-romantico texto-grande">
+                        Que sean muchos meses más, muchos años más, toda una vida juntos...
+                    </p>
+                    <div class="corazones-finales">
+                        ♥ ♥ ♥
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pantalla de espera (antes de las fechas) -->
+    <section id="pantalla-espera" class="seccion-completa">
+        <div class="contenedor-espera">
+            <h1 class="titulo-espera">Algo Especial Está Por Venir...</h1>
+            <div class="reloj-cuenta">
+                <p class="texto-espera">Esta página se desbloqueará en:</p>
+                <div id="contador" class="contador-tiempo"></div>
+            </div>
+            <div class="corazon-espera">♥</div>
+            <p class="mensaje-espera">Con amor, Mateo</p>
+        </div>
+    </section>
+
+    <!-- Navegación entre secciones (solo visible cuando corresponda) -->
+    <nav id="navegacion" class="navegacion-secciones oculta">
+        <button class="nav-btn" data-seccion="peticion">12 Feb - Petición</button>
+        <button class="nav-btn" data-seccion="viernes13">13 Feb - Viernes 13</button>
+        <button class="nav-btn" data-seccion="sanvalentin">14 Feb - San Valentín</button>
+        <button class="nav-btn" data-seccion="aniversario">14 Feb - 3 Meses</button>
+    </nav>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
