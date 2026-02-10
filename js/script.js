@@ -8,11 +8,12 @@
 /* ============================================ */
 
 const FECHAS = {
-    peticion: new Date(Date.UTC(2026, 1, 1, 0, 0, 0)),      // 12 de febrero 2026
-    viernes13: new Date(Date.UTC(2026, 1, 1, 0, 0, 0)),     // 13 de febrero 2026
-    sanvalentin: new Date(Date.UTC(2026, 1, 1, 0, 0, 0)),   // 14 de febrero 2026
-    aniversario: new Date(Date.UTC(2026, 1, 1, 0, 0, 0))    // 14 de febrero 2026 (mismo día)
+    peticion: new Date(Date.UTC(2026, 1, 12, 0, 0, 0)),      // 12 de febrero 2026
+    viernes13: new Date(Date.UTC(2026, 1, 13, 0, 0, 0)),     // 13 de febrero 2026
+    sanvalentin: new Date(Date.UTC(2026, 1, 14, 0, 0, 0)),   // 14 de febrero 2026
+    aniversario: new Date(Date.UTC(2026, 1, 14, 0, 0, 0))    // 14 de febrero 2026 (mismo día)
 };
+
 
 /* ============================================ */
 /* VARIABLES GLOBALES */
@@ -701,3 +702,4 @@ console.log('══════════════════════�
 console.log('✅ JavaScript cargado correctamente');
 
 console.log('📅 Fechas configuradas:', FECHAS);
+
